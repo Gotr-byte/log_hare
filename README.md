@@ -1,8 +1,8 @@
 Log your command line in your current directory. Run: 
 
-chmod +x log_hare.sh
+```chmod +x log_hare.sh```
 
-bash log_hare.sh
+```bash log_hare.sh```
 
 This was made to help with a study project with a project using a live os.
 
